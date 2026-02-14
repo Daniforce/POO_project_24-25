@@ -1,0 +1,17 @@
+Marcelo Rebelo de Sousa#123123123#Continente
+António Costa#234234234#Acores
+João Baião#345345345#Madeira
+
+---
+1#123123123#15/11/2024
+NormalIVA#1#Bolachas Integrais#Boas#3#2#false#normal
+ReducedIVA#2#After Eight#Chocolate#2#6#false#reduzida#GMP,HACCP
+---
+2#123123123#16/11/2024
+WithPrescription#1#Sholagut#Estômago#10#1#true#Luís Cordeiro
+---
+3#234234234#17/11/2024
+Other#1#Pensos#Cura#7#1#false#outro
+---
+4#345345345#18/11/2024
+Canned#1#Manga conservada#Suculenta#2#2#true#intermedia#enlatados
